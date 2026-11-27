@@ -9,7 +9,7 @@ My name is Josef and I work as a software engineer. I enjoy building small proje
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/jsfraz/whisper">Whisper</a></h3>
+      <h3><a href="https://github.com/jsfraz/shept">Shept</a></h3>
       <p>Self-hosted end-to-end encrypted messenger.</p>
       <p>
         <img alt="SQLite" src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat-square&logo=sqlite&logoColor=white" />
